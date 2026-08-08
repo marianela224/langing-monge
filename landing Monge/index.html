@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monge | Servicios de Pintura</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Barra de navegación superior estilo Apple -->
+    <nav class="top-nav">
+        <ul>
+            <li><a href="#inicio">INICIO</a></li>
+            <li><a href="#servicios">SERVICIOS</a></li>
+            <li><a href="#testimonios">TESTIMONIOS</a></li>
+            <li><a href="#contacto">CONTACTOS</a></li>
+        </ul>
+    </nav>
+
+    <main class="hero-container" id="inicio">
+        <section class="hero-sticky">
+            <!-- Background Image: Usando la imagen que el usuario proporcione (guardar como fondo-pintura.jpg) -->
+            <div class="bg-image" style="background-image: url('fondo-pintura.jpg');"></div>
+            <div class="bg-overlay"></div>
+            
+            <div class="hero-content">
+                <h1 class="main-title">Transformamos Tus Espacios con <span class="highlight">acabados de Alta calidad.</span></h1>
+                
+                <div class="hidden-elements">
+                    <h2 class="subtitle">Trabajo limpio, garantizado.</h2>
+                    <a href="https://wa.me/5491139362278?text=Hola%2C%20visite%20tu%20pagina%20Compa%C3%B1ia%20Monge%20pinturas.%20Quiero%20info%21" class="cta-button" target="_blank" rel="noopener noreferrer">
+                        Obtén presupuesto gratis
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="whatsapp-icon"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <span>Desliza para ver más</span>
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Barra de Confianza -->
+    <section class="trust-bar">
+        <div class="trust-container">
+            <div class="trust-item">
+                <div class="trust-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                </div>
+                <div class="trust-text">
+                    <h3>+20 Años</h3>
+                    <p>de calidad y experiencia</p>
+                </div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                </div>
+                <div class="trust-text">
+                    <h3>Presupuestos</h3>
+                    <p>sin compromiso en el momento</p>
+                </div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                </div>
+                <div class="trust-text">
+                    <h3>Calidad Premium</h3>
+                    <p>Uso de pinturas de primeras marcas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Servicios -->
+    <section class="services-section" id="servicios">
+        <div class="services-header">
+            <div class="section-badge slide-in-text right">Lo que hacemos</div>
+            <h2 class="slide-in-text left">Nuestros <span class="gradient-text">Servicios</span></h2>
+            <p class="slide-in-text right"><span style="color: #cbd5e1; font-weight: 600;">Compañía Monge Pinturas</span> se especializa en brindar soluciones integrales. Conoce nuestro catálogo de servicios diseñados para ofrecer durabilidad y estética de primer nivel.</p>
+        </div>
+
+        <div class="services-grid">
+            <!-- Servicio 1: Oficinas -->
+            <div class="service-card slide-in-text left">
+                <div class="card-image-wrapper">
+                    <!-- Recuerda guardar tu imagen 1 como 'oficinas.jpg' en la carpeta -->
+                    <div class="card-image" style="background-image: url('oficinas.jpg');"></div>
+                    <div class="card-gradient"></div>
+                    <h3 class="card-title">Pintura Corporativa y Oficinas</h3>
+                </div>
+                <div class="card-content">
+                    <p>Renovamos espacios de trabajo para inspirar productividad. Trabajamos con rapidez y limpieza para no interrumpir la rutina de tu empresa.</p>
+                </div>
+            </div>
+
+            <!-- Servicio 2: Casas -->
+            <div class="service-card slide-in-text right">
+                <div class="card-image-wrapper">
+                    <!-- Recuerda guardar tu imagen 2 como 'casas.jpg' en la carpeta -->
+                    <div class="card-image" style="background-image: url('casas.jpg');"></div>
+                    <div class="card-gradient"></div>
+                    <h3 class="card-title">Pintura Residencial Premium</h3>
+                </div>
+                <div class="card-content">
+                    <p>Transformación total de tu hogar. Incluye tratamiento previo con enduido plástico, y aplicación de barnices y lacas de alta durabilidad.</p>
+                </div>
+            </div>
+
+            <!-- Servicio 3: Paredes Impermeables -->
+            <div class="service-card slide-in-text left">
+                <div class="card-image-wrapper">
+                    <!-- Recuerda guardar tu imagen 3 como 'paredes.jpg' en la carpeta -->
+                    <div class="card-image" style="background-image: url('paredes.jpg');"></div>
+                    <div class="card-gradient"></div>
+                    <h3 class="card-title">Impermeabilización de Muros</h3>
+                </div>
+                <div class="card-content">
+                    <p>Protección definitiva contra la humedad. Aplicamos selladores y pintura impermeable de última generación para cuidar tus fachadas.</p>
+                </div>
+            </div>
+
+            <!-- Servicio 4: Terrazas -->
+            <div class="service-card slide-in-text right">
+                <div class="card-image-wrapper">
+                    <!-- Recuerda guardar tu imagen 4 como 'terraza.jpg' en la carpeta -->
+                    <div class="card-image" style="background-image: url('terraza.jpg');"></div>
+                    <div class="card-gradient"></div>
+                    <h3 class="card-title">Tratamiento de Terrazas</h3>
+                </div>
+                <div class="card-content">
+                    <p>Soluciones eficaces y duraderas contra filtraciones. Especialistas en colocación de membrana líquida de alto tránsito y membrana asfáltica a fuego.</p>
+                </div>
+            </div>
+
+            <!-- Servicio 5: Pisos -->
+            <div class="service-card slide-in-text left">
+                <div class="card-image-wrapper">
+                    <!-- Recuerda guardar tu imagen 5 como 'pisos.jpg' en la carpeta -->
+                    <div class="card-image" style="background-image: url('pisos.jpg');"></div>
+                    <div class="card-gradient"></div>
+                    <h3 class="card-title">Plastificado de Pisos</h3>
+                </div>
+                <div class="card-content">
+                    <p>Devolvemos el brillo y la vida a tus pisos de madera. Utilizamos lacas y plastificantes de máxima resistencia para un acabado impecable.</p>
+                </div>
+            </div>
+
+            <!-- Servicio 6: Humedad -->
+            <div class="service-card slide-in-text right">
+                <div class="card-image-wrapper">
+                    <!-- Recuerda guardar tu imagen 6 como 'humedad.jpg' en la carpeta -->
+                    <div class="card-image" style="background-image: url('humedad.jpg');"></div>
+                    <div class="card-gradient"></div>
+                    <h3 class="card-title">Soluciones Anti-Humedad</h3>
+                </div>
+                <div class="card-content">
+                    <p>Erradicamos hongos y manchas de humedad desde la raíz, aplicando tratamientos específicos y pinturas antihongos de larga duración.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Trabajos Realizados -->
+    <section class="portfolio-section" id="trabajos">
+        <div class="portfolio-header">
+            <h2 class="slide-in-text left">Algunos de <span class="gradient-text">nuestros trabajos</span></h2>
+            <p class="slide-in-text right">Hablamos con resultados. Mira el Antes y Después real de los espacios que hemos transformado con dedicación y pintura de alta calidad.</p>
+        </div>
+
+        <div class="gallery-wrapper">
+            <div class="portfolio-gallery">
+                <!-- Proyecto 1 -->
+                <div class="portfolio-card">
+                    <div class="project-image-container">
+                        <div class="project-image" style="background-image: url('proyecto1.jpg');"></div>
+                        <div class="watermark-cover"></div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Renovación Fachada Exterior</h3>
+                        <p>Tratamiento de humedad y aplicación de pintura premium.</p>
+                    </div>
+                </div>
+
+                <!-- Proyecto 2 -->
+                <div class="portfolio-card">
+                    <div class="project-image-container">
+                        <div class="project-image" style="background-image: url('proyecto2.jpg');"></div>
+                        <div class="watermark-cover"></div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Restauración de Oficina</h3>
+                        <p>Enduido plástico completo y esmalte sintético en aberturas.</p>
+                    </div>
+                </div>
+
+                <!-- Proyecto 3 -->
+                <div class="portfolio-card">
+                    <div class="project-image-container">
+                        <div class="project-image" style="background-image: url('proyecto3.jpg');"></div>
+                        <div class="watermark-cover"></div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Plastificado de Pisos</h3>
+                        <p>Pulido a madera viva y tres manos de laca poliuretánica.</p>
+                    </div>
+                </div>
+
+                <!-- Proyecto 4 -->
+                <div class="portfolio-card">
+                    <div class="project-image-container">
+                        <div class="project-image" style="background-image: url('proyecto4.jpg');"></div>
+                        <div class="watermark-cover"></div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Protección Total del Entorno</h3>
+                        <p>Cuidamos tus espacios como si fueran nuestros. Protegemos meticulosamente muebles, pisos y aberturas para garantizar un trabajo impecable y libre de manchas.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Pequeña barra deslizable visual (Scrollbar personalizada) -->
+            <div class="custom-scrollbar-container">
+                <input type="range" min="0" max="100" value="0" class="gallery-slider">
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Testimonios -->
+    <section class="testimonials-section" id="testimonios">
+        <div class="testimonials-header">
+            <h2 class="slide-in-text left">Lo que dicen <span class="gradient-text">nuestros clientes</span></h2>
+            <p class="slide-in-text right">La satisfacción y confianza de quienes ya nos eligieron es nuestra mejor carta de presentación.</p>
+        </div>
+
+        <div class="testimonials-container">
+            <!-- Testimonio 1 -->
+            <div class="testimonial-card slide-in-text left">
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">"Contratamos a Monge para pintar toda nuestra casa. El nivel de detalle es increíble, cumplieron con el tiempo y no mancharon ni un solo mueble. Súper recomendables."</p>
+                <div class="client-info">
+                    <!-- Recuerda poner avatar1.jpg en tu carpeta o se verá un círculo de color -->
+                    <div class="client-avatar" style="background-image: url('avatar1.jpg');"></div>
+                    <div>
+                        <h4>Carlos Rodríguez</h4>
+                        <span>Renovación de Casa</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonio 2 -->
+            <div class="testimonial-card slide-in-text right">
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">"Teníamos un problema enorme de humedad en el living. Vinieron, lo solucionaron de raíz y el acabado de la pintura quedó impecable. Profesionales de verdad."</p>
+                <div class="client-info">
+                    <div class="client-avatar" style="background-image: url('avatar2.jpg');"></div>
+                    <div>
+                        <h4>Mariana López</h4>
+                        <span>Tratamiento Anti-Humedad</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonio 3 -->
+            <div class="testimonial-card slide-in-text left">
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">"Me plastificaron el piso de madera y quedó brillando como un espejo. El trabajo fue súper prolijo y la atención de primera. Volvería a llamarlos sin dudarlo."</p>
+                <div class="client-info">
+                    <div class="client-avatar" style="background-image: url('avatar3.jpg');"></div>
+                    <div>
+                        <h4>Diego Fernández</h4>
+                        <span>Plastificado de Pisos</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Contacto -->
+    <section class="contact-section" id="contacto">
+        <div class="contact-wrapper">
+            
+            <div class="contact-info slide-in-text left">
+                <h2>Comencemos tu <span class="gradient-text">próximo proyecto</span></h2>
+                <p>Escríbenos para solicitar un presupuesto sin cargo o asesoramiento personalizado.</p>
+                
+                <div class="contact-details">
+                    <a href="https://wa.me/5491139362278" target="_blank" class="contact-item">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                        +54 9 11 3936-2278
+                    </a>
+                    <a href="mailto:mongelu36@gmail.com?subject=Consulta%20desde%20sitio%20web&body=Hola%2C%20visite%20tu%20pagina%20Compa%C3%B1ia%20Monge%20pinturas.%20Quiero%20info%21" class="contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        mongelu36@gmail.com
+                    </a>
+                </div>
+
+                <div class="social-links">
+                    <a href="#" class="social-icon" title="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <a href="https://www.facebook.com/share/19M1acYx6s/?mibextid=wwXIfr" target="_blank" class="social-icon" title="Facebook">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-form slide-in-text right">
+                <form action="#" method="POST" id="presupuesto-form">
+                    <div class="input-group">
+                        <label for="nombre">Nombre Completo</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="whatsapp">Tu WhatsApp</label>
+                        <input type="tel" id="whatsapp" name="whatsapp" placeholder="Ej. +54 9 11 1234 5678" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="servicio">¿Qué servicio necesitas?</label>
+                        <select id="servicio" name="servicio" required>
+                            <option value="" disabled selected>Selecciona una opción</option>
+                            <option value="pintura_interior">Pintura Interior (Casas/Oficinas)</option>
+                            <option value="pintura_exterior">Pintura Exterior y Fachadas</option>
+                            <option value="humedad">Tratamiento de Humedad</option>
+                            <option value="pisos">Plastificado de Pisos</option>
+                            <option value="techos">Membranas y Terrazas</option>
+                            <option value="otro">Otro servicio / Asesoramiento</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="cta-button form-btn">Solicitar Presupuesto Gratis</button>
+                </form>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Botón flotante de WhatsApp -->
+    <a href="https://wa.me/5491139362278?text=Hola%2C%20visite%20tu%20pagina%20Compa%C3%B1ia%20Monge%20pinturas.%20Quiero%20info%21" target="_blank" class="whatsapp-float" title="Contáctanos por WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
